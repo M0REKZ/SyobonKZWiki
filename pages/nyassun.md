@@ -26,7 +26,7 @@ Shobon Action enemy, appears since the original game.
 
 The exact origin of this character is unsure, but in code comments it's named "Nyassun" (ニャッスン), which seems to be a mix of the name of Super Mario enemy "Dossun" (ドッスン) with "Nya" (ニャ, a cat "Meow") at the start, since this enemy is a cat counterpart of him.
 
-A character with a similar face can be found in [The Big Adventure of Owata's Life](), but it is not a cat and still don't know if the character is related somehow.
+A character with a similar face can be found in [The Big Adventure of Owata's Life]() which seems to be [Korinzu](https://riceballman.web.fc2.com//AA-Illust/Data/Korinzu.html), but it is not a cat and still don't know if the character is related to Nyassun somehow.
 
 ## Behavior
 

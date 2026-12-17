@@ -30,7 +30,11 @@ Shobon Action enemy, appears since the original game.
 
 It is based on [Jisaku Jien](https://web.archive.org/web/20260503051045/https://namelessrumia.heliohost.org/w/doku.php?id=jisaku_jien) 2ch character, which has Molalla's face
 
-In code comments it's named "Enemy", "Shell Enemy" or "Super Jien", people also just call it "Goomba"
+The community says that "Super jien" yellow crown is a reference to a japanese VIP Board, but usually it's confused with hair or spikes.
+
+The community also confused Shell Jien name with "Kora" since it is referenced in code comments as "Kora no teki" ("Shell-clad enemy")[^1]
+
+In code comments it's named "Enemy", "Shell Enemy","Super Jien" and "Jien Cannon" (or maybe "Cannon Jien"), people also just call it "Goomba" or "Onion" (as a reference to a youtube channel)
 
 ## Behavior
 
@@ -55,3 +59,7 @@ When the normal or super jien touch a mushroom, they become the big one
 ## Messages
 
 * TODO
+
+## References
+
+[^1]: [こうらの敵 translated to English](https://translate.google.com/?sl=ja&tl=en&text=%E3%81%93%E3%81%86%E3%82%89%E3%81%AE%E6%95%B5&op=translate)
